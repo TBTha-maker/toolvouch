@@ -27,6 +27,10 @@ export TOOLVOUCH_MAX_PER_CALL=0.05   # optional, default 0.05
 export TOOLVOUCH_MAX_PER_DAY=1       # optional, default 1
 ```
 
+## Other agents
+- **OpenClaw / Bankr Skills:** `install the toolvouch skill from https://github.com/TBTha-maker/toolvouch/tree/main/openclaw/toolvouch`
+- **ElizaOS:** `import { toolvouchPlugin } from "toolvouch/elizaos"` (in `toolvouch` 0.2.0+)
+
 ## Also available
 - npm: `npm install toolvouch`, or the CLI: `npx toolvouch find "web search"`
 - Python: `pip install toolvouch`
