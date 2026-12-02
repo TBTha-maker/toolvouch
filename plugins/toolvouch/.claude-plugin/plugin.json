@@ -1,0 +1,8 @@
+{
+  "name": "toolvouch",
+  "version": "0.1.0",
+  "description": "Verified paid APIs for any data task: find working x402 tools free, or route a task in one paid call with automatic failover. Charged only on success.",
+  "author": { "name": "ToolVouch" },
+  "homepage": "https://toolvouch.tbyuh88.workers.dev/developers",
+  "keywords": ["x402", "agent-tools", "web-search", "api-router", "mcp"]
+}

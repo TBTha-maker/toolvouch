@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "toolvouch": {
+      "type": "http",
+      "url": "https://toolvouch.tbyuh88.workers.dev/mcp"
+    }
+  }
+}

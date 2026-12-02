@@ -1,0 +1,16 @@
+{
+  "name": "toolvouch",
+  "owner": {
+    "name": "ToolVouch"
+  },
+  "metadata": {
+    "description": "ToolVouch: verified paid APIs for AI agents."
+  },
+  "plugins": [
+    {
+      "name": "toolvouch",
+      "source": "./plugins/toolvouch",
+      "description": "Verified paid APIs for any data task: find working x402 tools free, or route a task in one paid call with automatic failover."
+    }
+  ]
+}
